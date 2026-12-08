@@ -1,0 +1,15 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Id": "io.github.0-BlackSpectrum-0.peekdesktop",
+    "Name": "Peek Desktop",
+    "Description": "Peek the desktop on hover and minimize apps on click, with width control.",
+    "Icon": "user-desktop",
+    "Version": "1.0.0",
+    "Licence": "GPL-2.0-or-later",
+    "Category": "Windows and Tasks",
+    "Website": "https://github.com/0-BlackSpectrum-0/peek-desktop",
+    "Authors": [{ "Name": "BlackSpectrum" }]
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}
