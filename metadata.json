@@ -5,7 +5,7 @@
     "Name": "Peek Desktop",
     "Description": "Peek the desktop on hover and minimize apps on click, with width control.",
     "Icon": "user-desktop",
-    "Version": "1.0.1",
+    "Version": "1.0.0",
     "Licence": "GPL-2.0-or-later",
     "Category": "Windows and Tasks",
     "Website": "https://github.com/0-BlackSpectrum-0/peek-desktop",
